@@ -1,6 +1,6 @@
 # Making Your Own Game
 
-System 52 is designed to be a flexible engine that powers games across genres. [Rogue Frontier](https://rogue-frontier.org/1.0/) shows how the system can build a sci-fi game about a crew and their spaceship. A standard fantasy game might ditch the ship and swap Upbringings for Species allowing Elf, Dwarf, Human and Halfling Characters. A superhero game might give each Character 2 sets of Capabilities, one for the mask and one for the civilian identity, with the Scene deciding which set is in play.
+System 52 is designed to be a flexible engine that powers games across genres. [Rogue Frontier](https://rogue-frontier.org/1.0/){target="_blank"} shows how the system can build a sci-fi game about a crew and their spaceship. A standard fantasy game might ditch the ship and swap Upbringings for Species allowing Elf, Dwarf, Human and Halfling Characters. A superhero game might give each Character 2 sets of Capabilities, one for the mask and one for the civilian identity, with the Scene deciding which set is in play.
 
 This page walks you through the decisions you need to make to take the System 52 engine and make your own game with it.
 
@@ -13,7 +13,7 @@ Entities are what the Players control and thus a foundational decision for your 
 In most games a Player will control at least 1 Entity which is their character. For many games, this will be the only Entity. But other games might include vehicles, organizations, bases or more as additional Entities. These may belong to a single Player or be shared by the whole table.
 
 !!! note "Entities in Rogue Frontier"
-	In Rogue Frontier, each Player has a Character Entity they control exclusively and a shared Ship Entity they control together.
+	In [Rogue Frontier](https://rogue-frontier.org/1.0/character-creation/){target="_blank"}, each Player has a Character Entity they control exclusively and a shared Ship Entity they control together.
 
 An Entity:
 
@@ -41,7 +41,7 @@ A Capability must be able to take a Condition. A game element that uses suits an
 Most commonly, an Entity will have one Capability in each Domain/suit. This covers the standard case of a character with something like Strength (♣ clubs), Dexterity (♦ diamonds), Intelligence (♠ spades) and Charisma (♥ hearts), each with its own Rating. But Entities are not limited to one Capability per Domain. A character Entity might instead have the Domains of Defense (♣ clubs), Artifice (♦ diamonds), Attack (♠ spades) and Magic (♥ hearts), and hold both a Melee Attack Capability and a Ranged Attack Capability under ♠ spades.
 
 !!! note "Capabilities in Rogue Frontier"
-	Characters in Rogue Frontier have 4 Capabilities, one per suit. But Ship Capabilities are defined as Components and a Ship can have multiple of the same suit. For example, a Laser Cannon and a Railgun are both ♠ Spades Offense Components, and a Ship may mount both.
+	Characters in [Rogue Frontier](https://rogue-frontier.org/1.0/ship-fitting/#ship-capabilities-and-components){target="_blank"} have 4 Capabilities, one per suit. But Ship Capabilities are defined as Components and a Ship can have multiple of the same suit. For example, a Laser Cannon and a Railgun are both ♠ Spades Offense Components, and a Ship may mount both.
 
 ### Starting Ratings and Power Level
 
@@ -55,14 +55,14 @@ Decide how Players assign their starting Ratings: a fixed array, a point-buy bud
 This [spreadsheet](https://docs.google.com/spreadsheets/d/1LSRiUVhxCjlhJkEnoEk-3iNZqr7ios1Aoz8eHYYoG7Y) shows the odds of a Full Success and a Partial Success for every combination of Capability Rating and Challenge Rating. Use it to check how competent a given starting Rating will actually feel in play.
 
 !!! note "Starting Ratings in Rogue Frontier"
-	In Rogue Frontier, a Rating of 3 is average for ordinary people. Starting Characters are well above average, assigning the fixed array 8, 6, 4, 3 across their 4 Capabilities.
+	In [Rogue Frontier](https://rogue-frontier.org/1.0/character-creation/#character-capabilities){target="_blank"}, a Rating of 3 is average for ordinary people. Starting Characters are well above average, assigning the fixed array 8, 6, 4, 3 across their 4 Capabilities.
 
 ### Dealing with Capabilities below 0
 
 Conditions stack and subtract from a Capability's Rating, so enough of them can push it to 0 or below. The engine does not fix what a Capability there can do. That is your game's call, and it may even differ by kind of Entity. A game could let the Capability keep drawing at a penalty, floor the Rating at 1, or lock the Capability until it recovers.
 
 !!! note "Capabilities below 0 in Rogue Frontier"
-	In Rogue Frontier, each of a Character's 4 Capabilities is a whole suit, so a Capability at 0 or below means no card of that suit can Hit: the Capability still draws, and every card selected for it counts as a Miss. A Ship handles its Components differently.
+	In [Rogue Frontier](https://rogue-frontier.org/1.0/running-the-game/#capability-ratings-below-1){target="_blank"}, each of a Character's 4 Capabilities is a whole suit, so a Capability at 0 or below means no card of that suit can Hit: the Capability still draws, and every card selected for it counts as a Miss. A Ship handles its Components differently.
 
 ### Advancement
 
@@ -71,7 +71,7 @@ An Entity earns XP from Misses. Decide where each kind of Entity stores it: a si
 Then decide how a Player raises a Capability's Rating, or whether they can at all. If XP is the currency for raising Ratings, the engine suggests a cost of the current Rating + 1.
 
 !!! note "Advancement in Rogue Frontier"
-	In Rogue Frontier, a Character keeps a separate XP pool for each of their 4 Capabilities. Ratings advance at the suggested cost, paid from that Capability's pool. So raising ♠ Spades from 6 to 7 costs 7 ♠ Spades XP.
+	In [Rogue Frontier](https://rogue-frontier.org/1.0/advancement/#spending-xp){target="_blank"}, a Character keeps a separate XP pool for each of their 4 Capabilities. Ratings advance at the suggested cost, paid from that Capability's pool. So raising ♠ Spades from 6 to 7 costs 7 ♠ Spades XP.
 
 	A Ship's XP goes into a single shared pool, and a Miss on any Component feeds it. That XP does not raise Component Ratings, however. It is spent to raise the Ship's Fit Maximums, the budget of space and power each suit's Components can draw on, making room for bigger Components.
 
@@ -80,7 +80,7 @@ Then decide how a Player raises a Capability's Rating, or whether they can at al
 Raising Capability Ratings with XP is only the default approach suggested by System 52. Games can offer other ways to upgrade Ratings and may define new ways to use XP.
 
 !!! note "Upgrade paths in Rogue Frontier"
-	Rogue Frontier adds Qualities which are Abilities bought with the XP of a matching suit. Its Ships upgrade their Capabilities by a path all their own: instead of raising a Component's Rating, the Ship swaps in better Components bought with Loot, a wealth currency earned on missions.
+	[Rogue Frontier](https://rogue-frontier.org/1.0/advancement/#upgrading-your-ship){target="_blank"} adds Qualities which are Abilities bought with the XP of a matching suit. Its Ships upgrade their Capabilities by a path all their own: instead of raising a Component's Rating, the Ship swaps in better Components bought with Loot, a wealth currency earned on missions.
 
 ### Adversity
 
@@ -96,14 +96,14 @@ The engine gives Adversity one job: a full track (5 banked Misses) is spent all 
 	Make the Ability worth the price: it should flip a disaster, not dodge a single Consequence.
 
 !!! note "Special Moves in Rogue Frontier"
-	In Rogue Frontier, these Abilities are called Special Moves, and they come from three sources. A Character's Upbringing grants one, tied to the Adversity Track of the Character Capability of the same suit. A Ship's Class grants two, both fueled by the Ship's single shared track. And every Quality grants one at Level 5, the capstone to its advancement.
+	In [Rogue Frontier](https://rogue-frontier.org/1.0/advancement/#special-moves){target="_blank"}, these Abilities are called Special Moves, and they come from three sources. A Character's Upbringing grants one, tied to the Adversity Track of the Character Capability of the same suit. A Ship's Class grants two, both fueled by the Ship's single shared track. And every Quality grants one at Level 5, the capstone to its advancement.
 
 ### Other Abilities
 
 Abilities are everything a game grants its Entities beyond their Capabilities: powers, feats, spells, NPC companions, gear, etc. The effect types below apply to Adversity-fueled Abilities too.
 
 !!! note "Abilities in Rogue Frontier"
-	In Rogue Frontier, Qualities are game-specific Abilities. Each Quality has 5 levels, bought with the XP of its matching suit. Each level grants a new Ability with Level 5 granting the Quality's Special Move.
+	In [Rogue Frontier](https://rogue-frontier.org/1.0/qualities/){target="_blank"}, Qualities are game-specific Abilities. Each Quality has 5 levels, bought with the XP of its matching suit. Each level grants a new Ability with Level 5 granting the Quality's Special Move.
 
 Your game can invent any Abilities you need. These are the common types to consider. Each section names the dials particular to its effect. The universal dials gathered below, such as how often an Ability can be used, apply to every effect.
 
@@ -267,7 +267,7 @@ Narrative effects can't really be placed on the power score scale because of how
 An automatic success is the top of our scale at 20 (assuming it's used on a Failure).
 
 !!! note "Automatic success in Rogue Frontier"
-	Rogue Frontier has no automatic success Abilities. Every Ability in the game modifies a draw instead of replacing one. That is a design stance of the game, not a rule of the engine.
+	[Rogue Frontier](https://rogue-frontier.org/1.0/qualities/){target="_blank"} has no automatic success Abilities. Every Ability in the game modifies a draw instead of replacing one. That is a design stance of the game, not a rule of the engine.
 
 ##### Duration and Frequency
 
@@ -302,7 +302,7 @@ Balancing an Ability means tuning its dials until the frequency-adjusted power s
 - **Counterweights.** A built-in penalty as part of the payment, such as a bonus that becomes a penalty in the opposite situation, or a cost that lands after the effect ends.
 
 !!! note "Balancing in Rogue Frontier"
-	In Rogue Frontier, the Celebrity's Familiar Face grants +1 ♥ Hearts with any NPC from a civilized Solar System. Per use, that is a +1 Capability Rating bonus, worth about 0.8. For frequency: a Character has 4 Capabilities and every Challenge uses 2 of them, so each Capability is in play in about half of all Challenges. At an assumed rate of 10 Challenges per Session, that is 5 Challenges per Session it will be used. 0.8 × 5 is a frequency-adjusted power score of 4.
+	In [Rogue Frontier](https://rogue-frontier.org/1.0/qualities/celebrity/){target="_blank"}, the Celebrity's Familiar Face grants +1 ♥ Hearts with any NPC from a civilized Solar System. Per use, that is a +1 Capability Rating bonus, worth about 0.8. For frequency: a Character has 4 Capabilities and every Challenge uses 2 of them, so each Capability is in play in about half of all Challenges. At an assumed rate of 10 Challenges per Session, that is 5 Challenges per Session it will be used. 0.8 × 5 is a frequency-adjusted power score of 4.
 
 	The Pilot's Leaf on the Wind allows 1 redraw per Session in a piloting Challenge. Its power score is about 11.5 per use. For frequency: the clock says once per Session, but the trigger is narrower than the clock. Piloting is Ship action, about a third of a typical Session, and some Sessions never offer a piloting draw worth redrawing. So multiply by 0.5, for a frequency-adjusted power score of about 6. Piloting Challenges also run high stakes, so each step recovered is worth a bit more than the scale's average: call it 6 to 8.
 
@@ -323,7 +323,7 @@ The Challenge Rating represents how hard it is for your Players to score a Hit o
 An adversary might be defeated with one Hit. Alternatively, it might have a number of Hit Points, and scoring a Partial Success reduces that by 1 while a Full Success reduces it by 2. Or an adversary may have its own Rating for each suit, hearts representing its emotional health and clubs its physical condition. System 52 makes no statements about what a Hit means in your game.
 
 !!! note "Adversaries in Rogue Frontier"
-	In Rogue Frontier, most adversaries are Obstacles and are vanquished with one Hit. Some tougher adversaries have a tag like `+armor` or `+hidden` which must be resolved first, meaning it takes two Hits to defeat them. Some adversaries are Hurdles and are resolved in one Challenge, even if it's a Failure with no Hits.
+	In [Rogue Frontier](https://rogue-frontier.org/1.0/running-the-game/#hurdles-and-obstacles){target="_blank"}, most adversaries are Obstacles and are vanquished with one Hit. Some tougher adversaries have a tag like `+armor` or `+hidden` which must be resolved first, meaning it takes two Hits to defeat them. Some adversaries are Hurdles and are resolved in one Challenge, even if it's a Failure with no Hits.
 
 System 52 does give guidance for how to scale Conditions and Complications in [Consequence Rating](consequences.md#consequence-rating). But you may reduce or increase these to make your game more or less challenging for the Players.
 
@@ -350,4 +350,4 @@ System 52 does not have a more granular unit of a "turn", but your game may choo
 The engine clears Conditions only through Condition Recovery Challenges. You may choose to make your game more forgiving by providing other methods of Condition Recovery, in addition.
 
 !!! note "Condition Recovery in Rogue Frontier"
-	Rogue Frontier is slightly more forgiving than core System 52. Players may remove a single Rating 1 Condition from their Character Entity for free at the start of each Session, so small scrapes do not pile up.
+	[Rogue Frontier](https://rogue-frontier.org/1.0/playing-the-game/#automatic-condition-recovery){target="_blank"} is slightly more forgiving than core System 52. Players may remove a single Rating 1 Condition from their Character Entity for free at the start of each Session, so small scrapes do not pile up.

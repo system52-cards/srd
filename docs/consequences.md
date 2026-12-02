@@ -37,7 +37,7 @@ A **Complication** is not attached to a Capability. It's a new fictional element
 The Complication's form follows the Miss card's suit: the GM introduces a Complication that makes sense for the Domain mapped to the Capability of that suit. If the game has multiple sets of Capabilities with different Domains, the GM picks the Domain that makes the most sense. The GM may also choose to define a whole new mapping of suits to Domains for the express purpose of introducing Complications, particularly if the Entity Capabilities in their game are more narrow than broad.
 
 !!! note "Complication suits in Rogue Frontier"
-	In Rogue Frontier, Complications always use the broad Character Capability Domains, even when the Miss card came from a Ship Challenge. The narrow Ship suits decide which Component a Condition lands on, never a Complication's form.
+	In [Rogue Frontier](https://rogue-frontier.org/1.0/running-the-game/#complication-suits){target="_blank"}, Complications always use the broad Character Capability Domains, even when the Miss card came from a Ship Challenge. The narrow Ship suits decide which Component a Condition lands on, never a Complication's form.
 
 A Complication has two dimensions: **Severity**, how much impact it has, and **Persistence**, how long it lasts. The GM has full latitude over what a Complication is in the fiction; the guidance below sets its mechanical weight.
 
