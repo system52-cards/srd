@@ -4,7 +4,7 @@ Every Challenge follows the [Core Mechanic](core-mechanic.md) with the following
 
 ## Critical Successes
 
-In most Challenge types, a Critical Success grants an [Advantage](advantages.md). The Challenge Rating sets how many points the Player has to build it from its baseline as per [Improving an Advantage](advantages.md#improving-an-advantage):
+In most Challenge types, a Critical Success grants an [Advantage](advantages.md). The number of cards drawn sets how many points the Player has to build it from its baseline as per [Improving an Advantage](advantages.md#improving-an-advantage):
 
 | Challenge Rating | Advantage Points |
 | ---------------- | ---------------- |
