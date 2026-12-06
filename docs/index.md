@@ -2,7 +2,7 @@
 
 # System 52
 
-System 52 is a tabletop RPG engine that resolves every action with a standard deck of 52 playing cards. This System Reference Document contains the complete core mechanics of the engine. The first example full game built from System 52 is [Rogue Frontier](https://rogue-frontier.org/1.0/){target="_blank"}.
+System 52 is a tabletop RPG engine that resolves every action with a standard deck of 52 playing cards. This System Reference Document contains the complete core mechanics of the engine. The first example full game built from System 52 is [Rogue Frontier](https://rogue-frontier.org/1.1/){target="_blank"}.
 
 ## System Reference Document
 

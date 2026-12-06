@@ -7,7 +7,7 @@
 An Entity is anything the Player has agency over. A Character is the most common type of Entity.
 
 !!! note "Entities in Rogue Frontier"
-	In [Rogue Frontier](https://rogue-frontier.org/1.0/character-creation/){target="_blank"}, the Characters and the Ship are **Entities**.
+	In [Rogue Frontier](https://rogue-frontier.org/1.1/character-creation/){target="_blank"}, the Characters and the Ship are **Entities**.
 
 ## Domains
 
@@ -32,7 +32,7 @@ A Rating cannot rise above King. When an effect pushes a Capability's effective 
 A Capability must also be capable of taking a [Condition](consequences.md#conditions). Conditions are temporary Rating reductions with narrative causes.
 
 !!! note "Capabilities in Rogue Frontier"
-	In [Rogue Frontier](https://rogue-frontier.org/1.0/character-creation/#character-capabilities){target="_blank"}, Character Entities have exactly 4 **Capabilities**, one in each Domain.
+	In [Rogue Frontier](https://rogue-frontier.org/1.1/character-creation/#character-capabilities){target="_blank"}, Character Entities have exactly 4 **Capabilities**, one in each Domain.
 
 	Ship Capabilities are represented by Components. A Ship may have multiple Components of the same suit, so its Capability count varies.
 

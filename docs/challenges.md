@@ -34,7 +34,7 @@ The 2 Capabilities come from 2 different Entities a single Player controls, each
 - **XP and Adversity:** go to the Missed Capability, on whichever Entity holds it.
 
 !!! note "Two Entity Challenges in Rogue Frontier"
-	In [Rogue Frontier](https://rogue-frontier.org/1.0/playing-the-game/#ship-challenges){target="_blank"}, a Ship Challenge is a Two Entity Challenge.
+	In [Rogue Frontier](https://rogue-frontier.org/1.1/playing-the-game/#ship-challenges){target="_blank"}, a Ship Challenge is a Two Entity Challenge.
 
 ## Group Challenges
 
@@ -69,4 +69,4 @@ The Condition's Rating sets the Challenge Rating, 1 step harder for each point s
 - **Failure:** the GM either leaves the Condition unchanged, or drops its Rating by 1 and spends a Miss card on 1 Complication, never a Condition. The recovering Entity gains 1 XP and marks 1 Adversity Track box for the Capability that Missed.
 
 !!! note "Condition Recovery in Rogue Frontier"
-	In [Rogue Frontier](https://rogue-frontier.org/1.0/playing-the-game/#automatic-condition-recovery){target="_blank"}, at the start of each Session a Player may remove a single Rating 1 Condition from an Entity for free.
+	In [Rogue Frontier](https://rogue-frontier.org/1.1/playing-the-game/#automatic-condition-recovery){target="_blank"}, at the start of each Session a Player may remove a single Rating 1 Condition from an Entity for free.
