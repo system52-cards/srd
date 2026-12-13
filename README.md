@@ -1,22 +1,16 @@
-# SRD
+# System 52 SRD
 
-This repository is a **pipeline-generated public mirror**.  The source of truth
-is maintained in a private repository and published here automatically by the
-System 52 publish pipeline.
+This repo contains the Markdown source text used to generate the System 52 SRD
+website at <https://system52.cards>.
 
-**Do not open pull requests or issues in this repository.**  Contributions and
-bug reports should be directed to the appropriate channel for the project.
+It's designed to be read by agents, or for you to apply your own formatting to
+if the website isn't ideal for you to view the rules.
 
-## Read the docs
+## Questions, bugs and ideas
 
-The rendered documentation is available at:
-
-<https://system52.cards>
+Please don't open pull requests or issues here. Come chat with us on the
+[System 52 Discord](https://system52.cards/discord) instead.
 
 ## License
 
 Content in this repository is released under the terms of the LICENSE file in this repository.
-
----
-
-*This repository is updated automatically.  Manual edits will be overwritten.*
