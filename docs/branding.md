@@ -50,6 +50,19 @@ The isometric deck of cards, a pictorial mark for the engine.
 | ![Punched](assets/brand-kit/system-52-deck-isometric-punched.svg){ width="110" } | Punched | [SVG](assets/brand-kit/system-52-deck-isometric-punched.svg){ download="system-52-deck-isometric-punched.svg" } · [PNG](assets/brand-kit/png/system-52-deck-isometric-punched.png){ download="system-52-deck-isometric-punched.png" } |
 | ![Punched, for dark backgrounds](assets/brand-kit/system-52-deck-isometric-punched-dark.svg){ width="110" .brand-on-dark } | Punched, for dark backgrounds | [SVG](assets/brand-kit/system-52-deck-isometric-punched-dark.svg){ download="system-52-deck-isometric-punched-dark.svg" } · [PNG](assets/brand-kit/png/system-52-deck-isometric-punched-dark.png){ download="system-52-deck-isometric-punched-dark.png" } |
 
+### Share card
+
+The wordmark, deck and tagline together, sized 1200 × 630 for link previews and social posts. Solid, for dark backgrounds is the card this site uses.
+
+| Preview | Variant | Download |
+| --- | --- | --- |
+| ![Share card, solid, for dark backgrounds](assets/brand-kit/png/system-52-share-card-solid-dark.png){ width="240" } | Solid, for dark backgrounds | [PNG](assets/brand-kit/png/system-52-share-card-solid-dark.png){ download="system-52-share-card-solid-dark.png" } |
+| ![Share card, line, for dark backgrounds](assets/brand-kit/png/system-52-share-card-line-dark.png){ width="240" } | Line, for dark backgrounds | [PNG](assets/brand-kit/png/system-52-share-card-line-dark.png){ download="system-52-share-card-line-dark.png" } |
+| ![Share card, red, for dark backgrounds](assets/brand-kit/png/system-52-share-card-red-dark.png){ width="240" } | Red, for dark backgrounds | [PNG](assets/brand-kit/png/system-52-share-card-red-dark.png){ download="system-52-share-card-red-dark.png" } |
+| ![Share card, solid](assets/brand-kit/png/system-52-share-card-solid.png){ width="240" } | Solid | [PNG](assets/brand-kit/png/system-52-share-card-solid.png){ download="system-52-share-card-solid.png" } |
+| ![Share card, line](assets/brand-kit/png/system-52-share-card-line.png){ width="240" } | Line | [PNG](assets/brand-kit/png/system-52-share-card-line.png){ download="system-52-share-card-line.png" } |
+| ![Share card, red](assets/brand-kit/png/system-52-share-card-red.png){ width="240" } | Red | [PNG](assets/brand-kit/png/system-52-share-card-red.png){ download="system-52-share-card-red.png" } |
+
 ### Icons
 
 Square icons cut from the badge, for favicons, app icons and avatars. The 16, 32 and 48 pixel sizes crop to the card face so the digits stay legible.
@@ -81,6 +94,8 @@ The SRD is set in the [IBM Plex](https://www.ibm.com/plex/) family, which is fre
 | IBM Plex Serif | Body text |
 | IBM Plex Sans | Headings |
 | IBM Plex Mono | Cards and tables of values |
+
+The share card tagline is set in [Russo One](https://fonts.google.com/specimen/Russo+One), also free under the SIL Open Font License.
 
 ## Using the logos
 
